@@ -9,12 +9,12 @@
 #include <stdio.h>
 #include "protocol.h"
 
-#define WIFI_SSID  "AISFibre_B8_306_2.4G"
-#define WIFI_PASS  "TU@B8306"
-#define TB_HOST    "eu.thingsboard.cloud"
-#define TB_TOKEN   "mz09b65la6udzvsml8be"
+#define WIFI_SSID  "USERNAME"
+#define WIFI_PASS  "PASSWD"
+#define TB_HOST    "eu.thingsboard.cloud" //I use eu
+#define TB_TOKEN   "TOKEN"
 
-#define NUM_POLES   3
+#define NUM_POLES   number of pole
 #define OFFLINE_MS  3500
 #define HEARTBEAT_MS 10000   // resend everything every 10 s so ThingsBoard keeps updating
 
